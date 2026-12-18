@@ -1,16 +1,30 @@
-## Hi there 👋
+# Morning, I'm WasabiMonroe ☕
 
-<!--
-**WasabiMonroe/WasabiMonroe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker · Kotlin
 
-Here are some ideas to get you started:
+I'm a indie hacker. Curious developer, occasional writer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+- Learning French & Danish
+
+## These days
+
+- 📍 Around Milan Italy
+- 🔨 Building a data pipeline
+- 📚 Learning Lua and Go
+
+## Toolbox
+
+- Scala, C & Linux, Kotlin & Android, C#, JavaScript, SQL & PostgreSQL, TypeScript & React
+
+## Beyond code
+
+- Enjoys reading papers and basketball
+- Will happily debate editor themes
+
+## Who am I
+
+- 🎯 Interested in automation and web performance
+- 🗣️ Learning Arabic & Italian
+- 📍 Based in Milan Italy
